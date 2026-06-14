@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Training Proyect – Capacitación corporativa de alto impacto. Liderazgo, team building, e-learning y más."/>
+  <title>Training Proyect – Capacitación Corporativa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+
+<!-- ========== LOADER ========== -->
+<div class="loader" id="loader">
+  <div class="loader-logo">Training<span>.</span></div>
+  <div class="loader-bar"><div class="loader-fill" id="loader-fill"></div></div>
+</div>
+
+<!-- ========== CURSOR ========== -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-follower" id="cursor-follower"></div>
+
+<!-- ========== HEADER ========== -->
+<header class="header" id="header">
+  <nav class="nav">
+    <a href="#inicio" class="logo">Training<span>.</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#servicios" class="nav-link">Servicios</a></li>
+      <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+      <li><a href="#equipo" class="nav-link">Equipo</a></li>
+      <li><a href="#precios" class="nav-link">Planes</a></li>
+      <li><a href="#blog" class="nav-link">Blog</a></li>
+      <li><a href="#faq" class="nav-link">FAQ</a></li>
+      <li><a href="#contacto" class="nav-link">Contacto</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#contacto" class="btn-nav">Solicitar demo</a>
+      <button class="hamburger" id="hamburger" aria-label="Menú móvil">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="inicio">
+  <canvas id="particles-canvas"></canvas>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="badge-dot"></span> Más de 200 empresas confían en nosotros
+    </div>
+    <h1 class="hero-title">
+      <span class="line-wrap"><span class="line">Transforma el talento</span></span>
+      <span class="line-wrap"><span class="line">de tu <em class="gradient-text">organización</em></span></span>
+    </h1>
+    <p class="hero-sub">Diseñamos experiencias de capacitación corporativa que combinan metodología, tecnología y entretenimiento para resultados medibles.</p>
+    <div class="hero-btns">
+      <a href="#servicios" class="btn-primary magnetic">
+        <span>Explorar programas</span>
+        <i class="ti ti-arrow-right"></i>
+      </a>
+      <a href="#nosotros" class="btn-outline magnetic">
+        <i class="ti ti-player-play"></i>
+        <span>Ver video</span>
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="hstat"><strong class="count" data-target="200">0</strong><span>+</span><p>Empresas</p></div>
+      <div class="hstat-div"></div>
+      <div class="hstat"><strong class="count" data-target="98">0</strong><span>%</span><p>Satisfacción</p></div>
+      <div class="hstat-div"></div>
+      <div class="hstat"><strong class="count" data-target="12">0</strong><span> años</span><p>Experiencia</p></div>
+    </div>
+  </div>
+  <div class="hero-scroll-indicator">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span>Desplázate</span>
+  </div>
+  <div class="hero-gradient-orb orb-1"></div>
+  <div class="hero-gradient-orb orb-2"></div>
+  <div class="hero-gradient-orb orb-3"></div>
+</section>
+
+<!-- ========== LOGOS (clientes) ========== -->
+<section class="logos-section">
+  <p class="logos-label">Empresas que confían en nosotros</p>
+  <div class="logos-track-wrap">
+    <div class="logos-track" id="logos-track">
+      <div class="logo-item">Bancolombia</div>
+      <div class="logo-item">Grupo Éxito</div>
+      <div class="logo-item">Avianca</div>
+      <div class="logo-item">Davivienda</div>
+      <div class="logo-item">Cemex</div>
+      <div class="logo-item">Claro</div>
+      <div class="logo-item">Postobón</div>
+      <div class="logo-item">Nutresa</div>
+      <!-- duplicated for infinite scroll -->
+      <div class="logo-item">Bancolombia</div>
+      <div class="logo-item">Grupo Éxito</div>
+      <div class="logo-item">Avianca</div>
+      <div class="logo-item">Davivienda</div>
+      <div class="logo-item">Cemex</div>
+      <div class="logo-item">Claro</div>
+      <div class="logo-item">Postobón</div>
+      <div class="logo-item">Nutresa</div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SERVICIOS ========== -->
+<section class="section" id="servicios">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="label">Lo que hacemos</p>
+      <h2>Programas diseñados para<br><span class="gradient-text">resultados reales</span></h2>
+      <p class="section-desc">Cada solución es construida a medida de los objetivos de tu empresa. Sin plantillas, sin atajos.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal" data-delay="0">
+        <div class="sc-number">01</div>
+        <div class="sc-icon"><i class="ti ti-chart-line"></i></div>
+        <h3>Liderazgo Corporativo</h3>
+        <p>Formación ejecutiva de alto impacto para líderes que quieren transformar equipos y escalar resultados.</p>
+        <a href="#contacto" class="sc-link">Ver programa <i class="ti ti-arrow-right"></i></a>
+        <div class="sc-bg-glow"></div>
+      </div>
+      <div class="service-card reveal" data-delay="100">
+        <div class="sc-number">02</div>
+        <div class="sc-icon"><i class="ti ti-users"></i></div>
+        <h3>Trabajo en Equipo</h3>
+        <p>Dinámicas experienciales que fortalecen la cohesión, comunicación asertiva y cultura organizacional.</p>
+        <a href="#contacto" class="sc-link">Ver programa <i class="ti ti-arrow-right"></i></a>
+        <div class="sc-bg-glow"></div>
+      </div>
+      <div class="service-card reveal" data-delay="200">
+        <div class="sc-number">03</div>
+        <div class="sc-icon"><i class="ti ti-device-laptop"></i></div>
+        <h3>E-Learning</h3>
+        <p>Plataformas y contenidos digitales para capacitar equipos distribuidos sin importar la ubicación.</p>
+        <a href="#contacto" class="sc-link">Ver programa <i class="ti ti-arrow-right"></i></a>
+        <div class="sc-bg-glow"></div>
+      </div>
+      <div class="service-card reveal" data-delay="0">
+        <div class="sc-number">04</div>
+        <div class="sc-icon"><i class="ti ti-confetti"></i></div>
+        <h3>Team Building</h3>
+        <p>Experiencias de entretenimiento corporativo que generan motivación duradera y aprendizaje activo.</p>
+        <a href="#contacto" class="sc-link">Ver programa <i class="ti ti-arrow-right"></i></a>
+        <div class="sc-bg-glow"></div>
+      </div>
+      <div class="service-card reveal" data-delay="100">
+        <div class="sc-number">05</div>
+        <div class="sc-icon"><i class="ti ti-brain"></i></div>
+        <h3>Habilidades Blandas</h3>
+        <p>Comunicación efectiva, inteligencia emocional y pensamiento crítico para equipos de alto desempeño.</p>
+        <a href="#contacto" class="sc-link">Ver programa <i class="ti ti-arrow-right"></i></a>
+        <div class="sc-bg-glow"></div>
+      </div>
+      <div class="service-card reveal" data-delay="200">
+        <div class="sc-number">06</div>
+        <div class="sc-icon"><i class="ti ti-certificate"></i></div>
+        <h3>Certificaciones</h3>
+        <p>Programas acreditados que validan competencias clave y aumentan la empleabilidad de tu equipo.</p>
+        <a href="#contacto" class="sc-link">Ver programa <i class="ti ti-arrow-right"></i></a>
+        <div class="sc-bg-glow"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== NOSOTROS ========== -->
+<section class="section about-section" id="nosotros">
+  <div class="container about-grid">
+    <div class="about-visual reveal">
+      <div class="about-img-wrap">
+        <div class="about-img-main">
+          <div class="about-img-placeholder">
+            <i class="ti ti-users-group"></i>
+            <p>Nuestro equipo en acción</p>
+          </div>
+        </div>
+        <div class="about-card-float card-f1">
+          <i class="ti ti-award"></i>
+          <div><strong>+500</strong><span>Programas completados</span></div>
+        </div>
+        <div class="about-card-float card-f2">
+          <i class="ti ti-star"></i>
+          <div><strong>4.9/5</strong><span>Calificación promedio</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="about-content reveal">
+      <p class="label">Quiénes somos</p>
+      <h2>Un equipo apasionado por el <span class="gradient-text">desarrollo humano</span></h2>
+      <p class="about-desc">Desde 2012, hemos acompañado a organizaciones líderes en su camino hacia la excelencia. No somos un proveedor más: somos el aliado estratégico que tu empresa necesita.</p>
+      <div class="about-pillars">
+        <div class="pillar">
+          <div class="pillar-icon"><i class="ti ti-target"></i></div>
+          <div>
+            <h4>Metodología propia</h4>
+            <p>Desarrollada tras más de una década formando equipos de alta exigencia en toda Latinoamérica.</p>
+          </div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon"><i class="ti ti-chart-bar"></i></div>
+          <div>
+            <h4>Impacto medible</h4>
+            <p>Reportes de ROI claros con métricas de desempeño antes, durante y después de cada programa.</p>
+          </div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon"><i class="ti ti-shield-check"></i></div>
+          <div>
+            <h4>Facilitadores certificados</h4>
+            <p>Profesionales con experiencia real en el mundo corporativo y certificaciones internacionales.</p>
+          </div>
+        </div>
+      </div>
+      <a href="#contacto" class="btn-primary magnetic" style="margin-top:1.5rem">
+        <span>Conocer más</span><i class="ti ti-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== EQUIPO ========== -->
+<section class="section" id="equipo">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="label">Nuestro equipo</p>
+      <h2>Los expertos detrás de<br><span class="gradient-text">cada programa</span></h2>
+    </div>
+    <div class="team-grid">
+      <div class="team-card reveal" data-delay="0">
+        <div class="team-avatar"><div class="avatar-placeholder">CR</div></div>
+        <div class="team-info">
+          <h3>Carlos Ramírez</h3>
+          <p class="team-role">Director General</p>
+          <p class="team-bio">MBA con 15 años de experiencia en desarrollo organizacional y consultoría estratégica.</p>
+          <div class="team-social">
+            <a href="#" aria-label="LinkedIn"><i class="ti ti-brand-linkedin"></i></a>
+            <a href="#" aria-label="Twitter"><i class="ti ti-brand-twitter"></i></a>
+          </div>
+        </div>
+        <div class="tc-glow"></div>
+      </div>
+      <div class="team-card reveal" data-delay="100">
+        <div class="team-avatar"><div class="avatar-placeholder">SM</div></div>
+        <div class="team-info">
+          <h3>Sofía Mendoza</h3>
+          <p class="team-role">Directora de Programas</p>
+          <p class="team-bio">Psicóloga organizacional certificada en metodologías ágiles y facilitación de equipos.</p>
+          <div class="team-social">
+            <a href="#" aria-label="LinkedIn"><i class="ti ti-brand-linkedin"></i></a>
+            <a href="#" aria-label="Twitter"><i class="ti ti-brand-twitter"></i></a>
+          </div>
+        </div>
+        <div class="tc-glow"></div>
+      </div>
+      <div class="team-card reveal" data-delay="200">
+        <div class="team-avatar"><div class="avatar-placeholder">JT</div></div>
+        <div class="team-info">
+          <h3>Javier Torres</h3>
+          <p class="team-role">Lead Facilitador</p>
+          <p class="team-bio">Especialista en liderazgo transformacional con experiencia en más de 8 países.</p>
+          <div class="team-social">
+            <a href="#" aria-label="LinkedIn"><i class="ti ti-brand-linkedin"></i></a>
+            <a href="#" aria-label="Twitter"><i class="ti ti-brand-twitter"></i></a>
+          </div>
+        </div>
+        <div class="tc-glow"></div>
+      </div>
+      <div class="team-card reveal" data-delay="300">
+        <div class="team-avatar"><div class="avatar-placeholder">AL</div></div>
+        <div class="team-info">
+          <h3>Ana López</h3>
+          <p class="team-role">Diseñadora Instruccional</p>
+          <p class="team-bio">Experta en e-learning y diseño de experiencias de aprendizaje digitales inmersivas.</p>
+          <div class="team-social">
+            <a href="#" aria-label="LinkedIn"><i class="ti ti-brand-linkedin"></i></a>
+            <a href="#" aria-label="Twitter"><i class="ti ti-brand-twitter"></i></a>
+          </div>
+        </div>
+        <div class="tc-glow"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== TESTIMONIOS ========== -->
+<section class="section testimonios-section">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="label">Testimonios</p>
+      <h2>Lo que dicen nuestros <span class="gradient-text">clientes</span></h2>
+    </div>
+    <div class="testi-slider" id="testi-slider">
+      <div class="testi-track" id="testi-track">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Training Proyect transformó la dinámica de nuestro equipo directivo. Los resultados fueron visibles desde el primer mes. Totalmente recomendado."</p>
+          <div class="testi-author">
+            <div class="t-avatar">MR</div>
+            <div><strong>María Rodríguez</strong><span>Directora RRHH · Bancolombia</span></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"El programa de liderazgo superó todas nuestras expectativas. La metodología es única y los facilitadores son de clase mundial."</p>
+          <div class="testi-author">
+            <div class="t-avatar">JC</div>
+            <div><strong>Jorge Castro</strong><span>CEO · Innovatech Colombia</span></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Implementamos el e-learning para 400 empleados y la adopción fue del 94%. La plataforma es intuitiva y el contenido, excepcional."</p>
+          <div class="testi-author">
+            <div class="t-avatar">LP</div>
+            <div><strong>Laura Pérez</strong><span>Gerente de Talento · Grupo Éxito</span></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"El team building que realizaron con nosotros fue la mejor inversión del año. El compromiso del equipo creció notablemente."</p>
+          <div class="testi-author">
+            <div class="t-avatar">RG</div>
+            <div><strong>Ricardo García</strong><span>VP Operaciones · Avianca</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-controls">
+      <button class="testi-btn" id="testi-prev" aria-label="Anterior"><i class="ti ti-chevron-left"></i></button>
+      <div class="testi-dots" id="testi-dots"></div>
+      <button class="testi-btn" id="testi-next" aria-label="Siguiente"><i class="ti ti-chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PRECIOS ========== -->
+<section class="section" id="precios">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="label">Planes y precios</p>
+      <h2>Invierte en el activo más<br><span class="gradient-text">valioso: tu equipo</span></h2>
+      <p class="section-desc">Planes flexibles que se adaptan al tamaño y necesidades de tu organización.</p>
+    </div>
+    <div class="pricing-toggle reveal">
+      <span class="toggle-label active" id="tl-mensual">Mensual</span>
+      <div class="toggle-switch" id="price-toggle">
+        <div class="toggle-knob" id="toggle-knob"></div>
+      </div>
+      <span class="toggle-label" id="tl-anual">Anual <em class="save-badge">Ahorra 20%</em></span>
+    </div>
+    <div class="pricing-grid">
+      <div class="pricing-card reveal" data-delay="0">
+        <div class="plan-name">Starter</div>
+        <div class="plan-price">
+          <span class="currency">CO$</span>
+          <span class="amount" data-monthly="1.700.000" data-annual="1.360.000">1.700.000</span>
+          <span class="period">/mes</span>
+        </div>
+        <p class="plan-desc">Ideal para startups y equipos pequeños que inician su proceso de formación.</p>
+        <ul class="plan-features">
+          <li><i class="ti ti-check"></i> Hasta 20 participantes</li>
+          <li><i class="ti ti-check"></i> 2 programas al mes</li>
+          <li><i class="ti ti-check"></i> Acceso plataforma e-learning</li>
+          <li><i class="ti ti-check"></i> Reporte mensual básico</li>
+          <li class="disabled"><i class="ti ti-x"></i> Facilitador dedicado</li>
+          <li class="disabled"><i class="ti ti-x"></i> Soporte 24/7</li>
+        </ul>
+        <a href="#contacto" class="btn-outline-plan">Comenzar</a>
+      </div>
+      <div class="pricing-card featured reveal" data-delay="100">
+        <div class="plan-badge">Más popular</div>
+        <div class="plan-name">Professional</div>
+        <div class="plan-price">
+          <span class="currency">CO$</span>
+          <span class="amount" data-monthly="2.800.000" data-annual="2.240.000">2.800.000</span>
+          <span class="period">/mes</span>
+        </div>
+        <p class="plan-desc">Para empresas medianas que buscan resultados consistentes y medibles.</p>
+        <ul class="plan-features">
+          <li><i class="ti ti-check"></i> Hasta 100 participantes</li>
+          <li><i class="ti ti-check"></i> Programas ilimitados</li>
+          <li><i class="ti ti-check"></i> Plataforma e-learning premium</li>
+          <li><i class="ti ti-check"></i> Reportes de ROI detallados</li>
+          <li><i class="ti ti-check"></i> Facilitador dedicado</li>
+          <li class="disabled"><i class="ti ti-x"></i> Soporte 24/7</li>
+        </ul>
+        <a href="#contacto" class="btn-primary-plan">Comenzar</a>
+      </div>
+      <div class="pricing-card reveal" data-delay="200">
+        <div class="plan-name">Enterprise</div>
+        <div class="plan-price">
+          <span class="currency"></span>
+          <span class="amount" style="font-size:2rem">A medida</span>
+        </div>
+        <p class="plan-desc">Para grandes corporaciones con necesidades complejas y equipos distribuidos.</p>
+        <ul class="plan-features">
+          <li><i class="ti ti-check"></i> Participantes ilimitados</li>
+          <li><i class="ti ti-check"></i> Programas personalizados</li>
+          <li><i class="ti ti-check"></i> Plataforma white-label</li>
+          <li><i class="ti ti-check"></i> Dashboard ejecutivo en vivo</li>
+          <li><i class="ti ti-check"></i> Equipo dedicado</li>
+          <li><i class="ti ti-check"></i> Soporte 24/7</li>
+        </ul>
+        <a href="#contacto" class="btn-outline-plan">Contactar ventas</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== BLOG ========== -->
+<section class="section blog-section" id="blog">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="label">Blog & Recursos</p>
+      <h2>Insights para equipos de<br><span class="gradient-text">alto rendimiento</span></h2>
+    </div>
+    <div class="blog-grid">
+      <div class="blog-card featured-post reveal">
+        <div class="blog-img blog-img-1">
+          <span class="blog-category">Liderazgo</span>
+        </div>
+        <div class="blog-body">
+          <div class="blog-meta"><span><i class="ti ti-calendar"></i> 10 Jun 2025</span><span><i class="ti ti-clock"></i> 5 min</span></div>
+          <h3>Las 7 competencias del líder moderno en la era digital</h3>
+          <p>Descubre cómo los mejores líderes están redefiniendo su rol en un entorno de trabajo híbrido y cambiante.</p>
+          <a href="#" class="blog-link">Leer artículo <i class="ti ti-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="blog-card reveal" data-delay="100">
+        <div class="blog-img blog-img-2">
+          <span class="blog-category">Team Building</span>
+        </div>
+        <div class="blog-body">
+          <div class="blog-meta"><span><i class="ti ti-calendar"></i> 5 Jun 2025</span><span><i class="ti ti-clock"></i> 3 min</span></div>
+          <h3>Cómo medir el ROI de tus programas de capacitación</h3>
+          <p>Una guía práctica para cuantificar el impacto real de tu inversión en formación corporativa.</p>
+          <a href="#" class="blog-link">Leer artículo <i class="ti ti-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="blog-card reveal" data-delay="200">
+        <div class="blog-img blog-img-3">
+          <span class="blog-category">E-Learning</span>
+        </div>
+        <div class="blog-body">
+          <div class="blog-meta"><span><i class="ti ti-calendar"></i> 1 Jun 2025</span><span><i class="ti ti-clock"></i> 4 min</span></div>
+          <h3>E-learning corporativo: tendencias 2025 que debes conocer</h3>
+          <p>IA, microlearning y realidad aumentada están cambiando la capacitación digital para siempre.</p>
+          <a href="#" class="blog-link">Leer artículo <i class="ti ti-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FAQ ========== -->
+<section class="section" id="faq">
+  <div class="container faq-wrap">
+    <div class="section-head reveal">
+      <p class="label">Preguntas frecuentes</p>
+      <h2>Todo lo que necesitas<br><span class="gradient-text">saber</span></h2>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>¿Cuánto tiempo dura un programa de capacitación?</span>
+          <i class="ti ti-plus faq-icon"></i>
+        </button>
+        <div class="faq-a">
+          <p>Los programas varían según el plan y los objetivos. Tenemos talleres intensivos de 1 día, programas de 4 a 8 semanas y procesos anuales de desarrollo continuo. Diseñamos el calendario junto contigo.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>¿Los programas son presenciales, virtuales o híbridos?</span>
+          <i class="ti ti-plus faq-icon"></i>
+        </button>
+        <div class="faq-a">
+          <p>Ofrecemos las tres modalidades. Nuestra plataforma e-learning soporta equipos 100% remotos, y tenemos facilitadores disponibles en las principales ciudades de Colombia y Latinoamérica para sesiones presenciales o híbridas.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>¿Cómo se mide el impacto de los programas?</span>
+          <i class="ti ti-plus faq-icon"></i>
+        </button>
+        <div class="faq-a">
+          <p>Utilizamos el modelo Kirkpatrick de 4 niveles: reacción, aprendizaje, comportamiento y resultados. Entregamos reportes detallados con métricas de desempeño, NPS del programa y cálculo de ROI para justificar la inversión ante la dirección.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>¿Pueden adaptar los contenidos a nuestra industria?</span>
+          <i class="ti ti-plus faq-icon"></i>
+        </button>
+        <div class="faq-a">
+          <p>Sí. Hacemos un diagnóstico previo con tu equipo de RRHH para entender el contexto, la cultura y los retos específicos de tu organización. Todo el contenido se personaliza con casos reales de tu industria.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>¿Qué pasa si no quedo satisfecho con el programa?</span>
+          <i class="ti ti-plus faq-icon"></i>
+        </button>
+        <div class="faq-a">
+          <p>Ofrecemos garantía de satisfacción. Si al finalizar el primer módulo el equipo no percibe valor, hacemos los ajustes necesarios sin costo adicional. Tu inversión está protegida.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>¿Emiten certificados al finalizar los programas?</span>
+          <i class="ti ti-plus faq-icon"></i>
+        </button>
+        <div class="faq-a">
+          <p>Sí. Todos los participantes reciben certificados digitales con validez empresarial. Los programas de certificación avanzada están respaldados por alianzas con universidades e instituciones internacionales.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACTO ========== -->
+<section class="section contacto-section" id="contacto">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <p class="label">Contáctanos</p>
+        <h2>Hablemos de tu<br><span class="gradient-text">próximo programa</span></h2>
+        <p class="contact-desc">Cuéntanos tus objetivos y diseñamos juntos la solución ideal. Respondemos en menos de 24 horas.</p>
+        <div class="contact-items">
+          <div class="ci"><i class="ti ti-mail"></i><div><strong>Email</strong><span>hola@trainingproyect.com</span></div></div>
+          <div class="ci"><i class="ti ti-phone"></i><div><strong>Teléfono</strong><span>+57 (1) 234 5678</span></div></div>
+          <div class="ci"><i class="ti ti-map-pin"></i><div><strong>Oficinas</strong><span>Bogotá · Medellín · Barranquilla</span></div></div>
+        </div>
+        <div class="contact-social">
+          <a href="#" aria-label="LinkedIn"><i class="ti ti-brand-linkedin"></i></a>
+          <a href="#" aria-label="Instagram"><i class="ti ti-brand-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="ti ti-brand-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="ti ti-brand-youtube"></i></a>
+        </div>
+      </div>
+      <div class="contact-form-wrap reveal">
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row-2">
+            <div class="fg">
+              <label for="nombre">Nombre *</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required/>
+            </div>
+            <div class="fg">
+              <label for="empresa">Empresa *</label>
+              <input type="text" id="empresa" name="empresa" placeholder="Nombre de tu empresa" required/>
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="fg">
+              <label for="email">Correo *</label>
+              <input type="email" id="email" name="email" placeholder="tu@empresa.com" required/>
+            </div>
+            <div class="fg">
+              <label for="telefono">Teléfono</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="+57 300 000 0000"/>
+            </div>
+          </div>
+          <div class="fg">
+            <label for="servicio">Programa de interés</label>
+            <select id="servicio" name="servicio">
+              <option value="">Selecciona un programa</option>
+              <option>Liderazgo Corporativo</option>
+              <option>Trabajo en Equipo</option>
+              <option>E-Learning</option>
+              <option>Team Building</option>
+              <option>Habilidades Blandas</option>
+              <option>Certificaciones</option>
+              <option>Plan Enterprise</option>
+            </select>
+          </div>
+          <div class="fg">
+            <label for="mensaje">Mensaje *</label>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos sobre tu equipo y objetivos..." required></textarea>
+          </div>
+          <button type="submit" class="btn-submit magnetic">
+            <span>Enviar solicitud</span>
+            <i class="ti ti-send"></i>
+          </button>
+          <p class="form-note"><i class="ti ti-lock"></i> Tu información está segura. No hacemos spam.</p>
+          <div class="form-success" id="form-success">
+            <i class="ti ti-circle-check"></i>
+            <p>¡Mensaje enviado! Te contactaremos en menos de 24 horas.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo">Training<span>.</span></div>
+        <p>Transformamos organizaciones a través de la capacitación, el liderazgo y el entretenimiento corporativo.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="LinkedIn"><i class="ti ti-brand-linkedin"></i></a>
+          <a href="#" aria-label="Instagram"><i class="ti ti-brand-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="ti ti-brand-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="ti ti-brand-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="#servicios">Liderazgo Corporativo</a></li>
+          <li><a href="#servicios">Trabajo en Equipo</a></li>
+          <li><a href="#servicios">E-Learning</a></li>
+          <li><a href="#servicios">Team Building</a></li>
+          <li><a href="#servicios">Certificaciones</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Empresa</h4>
+        <ul>
+          <li><a href="#nosotros">Quiénes somos</a></li>
+          <li><a href="#equipo">Equipo</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#precios">Planes</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Newsletter</h4>
+        <p style="font-size:.85rem;color:var(--text-muted);margin-bottom:1rem">Recibe insights semanales sobre liderazgo y capacitación.</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="tu@email.com" aria-label="Email newsletter"/>
+          <button type="button" aria-label="Suscribir"><i class="ti ti-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Training Proyect. Todos los derechos reservados.</p>
+      <div class="footer-legal">
+        <a href="#">Política de privacidad</a>
+        <a href="#">Términos de uso</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button class="back-top" id="back-top" aria-label="Volver arriba"><i class="ti ti-arrow-up"></i></button>
+
+<script src="js/main.js"></script>
+</body>
+</html>
